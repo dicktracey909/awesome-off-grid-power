@@ -90,6 +90,7 @@ Inverter size, generator size and fuel use for backup and off-grid systems.
 - [Generator Fuel Consumption Calculator](https://gridwright.com/calculators/power/generator-fuel) - Fuel use, daily cost and runtime per tank for gasoline, diesel, propane and natural gas generators, with altitude and temperature derating.
 - [Propane Usage Calculator](https://gridwright.com/calculators/power/propane-usage) - How long a propane tank lasts for heating, cooking and generators, with appliance BTU ratings and tank sizes.
 - [CPSC Carbon Monoxide Information Center](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center) - US Consumer Product Safety Commission guidance on generator carbon monoxide: run portable generators outside only, at least 20 feet from the home, with the exhaust pointed away.
+- [Generator Size Calculator](https://github.com/Perufitlife/awesome-tiktok-shop/pull/3) - Pick the appliances you want to run to total running and starting watts and get the generator size class you need.
 
 ## Batteries
 
