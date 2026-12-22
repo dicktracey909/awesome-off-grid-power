@@ -80,6 +80,7 @@ Cable size, fuse size and voltage drop for DC and AC circuits.
 - [Blue Sea Systems Wire Sizing Chart](https://www.bluesea.com/support/reference/535/Voltage_Drop_in_Conductor_-_Wire_Sizing_Chart) - Wire size from current and circuit length at 3% or 10% voltage drop, for 12 and 24 V systems, with worked examples.
 - [Southwire Voltage Drop Calculator](https://www.southwire.com/calculator-vdrop) - A wire maker's calculator that finds the wire size for a voltage drop limit, or the voltage drop for a given conductor run, checked against NEC ampacity.
 - [NFPA 70 (NEC) Free Access](https://www.nfpa.org/for-professionals/codes-and-standards/list-of-codes-and-standards/free-access) - Read the US National Electrical Code online for free after signing in to an NFPA account. The code includes the US rules for solar PV and energy storage installations.
+- [GaugeCalc Voltage Drop Calculator](https://gaugecalc.com/tools/voltage-drop-calculator) - Calculates voltage drop for DC, single-phase and three-phase circuits, with AWG or mm² sizes for DC.
 
 ## Inverters, Generators and Fuel
 
