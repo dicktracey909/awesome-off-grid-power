@@ -38,6 +38,7 @@ Work out daily watt-hours, battery capacity and runtime from the loads you want 
 - [Renogy Power Needs Calculator](https://www.renogy.com/pages/renogy-calculator) - Estimates appliance energy use by scenario and suggests solar panel, battery and inverter sizes for RV, marine and tiny home systems. From a solar equipment maker.
 - [ENERGY STAR Product Finder](https://www.energystar.gov/productfinder/) - US EPA database of certified appliances. Use it to look up the rated energy use of a fridge, freezer or other appliance before sizing for it.
 - [UplinkGuide Power Calculator](https://uplinkguide.com/tools/power/) - Estimates daily watt-hours, battery runtime, battery size and solar panel power for satellite dishes, routers and other portable internet equipment.
+- [Fallback Atlas Off-Grid Comms Power Calculator](https://fallbackatlas.com/power-calculator/) - Estimates daily watt-hours, battery runtime and solar recharge for radios, mesh nodes, satellite messengers, Starlink Mini and other backup communication gear.
 
 ## Portable Power Stations
 
