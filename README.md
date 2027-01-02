@@ -99,6 +99,7 @@ How batteries charge, age and report their state of charge.
 - [LiFePO4 Voltage Chart](https://gridwright.com/blog/lifepo4-voltage-chart) - State of charge by voltage for single-cell, 12, 24 and 48 V LiFePO4 batteries, with cycle life against depth of discharge and the CC/CV charging stages.
 - [Charging LiFePO4 in Freezing Temperatures](https://gridwright.com/blog/lifepo4-cold-charging) - Why LiFePO4 batteries should not be charged below 32°F (0°C), with a temperature chart, three cold-weather solutions and the cost of self-heating batteries.
 - [Battery University](https://batteryuniversity.com/) - Free educational site with practical information on battery chemistries, charging, discharging and aging.
+- [EU Battery Passport Annex XIII Validator](https://github.com/torkild-alstad/eu-battery-passport-annex-xiii-validator) - Validates EU Battery Regulation (EU) 2023/1542 Annex XIII JSON passports for >2 kWh industrial/ESS and 0 kWh LMT packs and builds GS1 Digital Link QR URIs with Mod-10 checks. Python and Node.js (MIT, zero dependencies).
 
 ## Monitoring Platforms
 
